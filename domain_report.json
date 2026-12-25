@@ -1,0 +1,113 @@
+[
+    {
+        "generated_time": "09-07-2026 08:36:36",
+        "report_type": "DOMAIN",
+        "data": {
+            "WhoisRecord": {
+                "createdDate": "2003-07-12T07:15:15Z",
+                "updatedDate": "2025-07-11T07:04:47Z",
+                "expiresDate": "2026-07-12T07:15:15Z",
+                "createdDateNormalized": "2003-07-12 07:15:15 UTC",
+                "updatedDateNormalized": "2025-07-11 07:04:47 UTC",
+                "expiresDateNormalized": "2026-07-12 07:15:15 UTC",
+                "registrant": {
+                    "name": "Mr. Madhukar Gandhi",
+                    "organization": "Pollucon Laboratories Pvt. Ltd.",
+                    "street1": "544, Belgium Tower, Opp. Linear Bus Stand, Ring Road, ",
+                    "city": "Surat",
+                    "state": "Gujarat",
+                    "postalCode": "395003",
+                    "country": "INDIA",
+                    "countryCode": "IN",
+                    "email": "info@polluconlab.com",
+                    "telephone": "919824111849"
+                },
+                "administrativeContact": {
+                    "name": "Mr. Madhukar Gandhi",
+                    "organization": "Pollucon Laboratories Pvt. Ltd.",
+                    "street1": "544, Belgium Tower, Opp. Linear Bus Stand, Ring Road, ",
+                    "city": "Surat",
+                    "state": "Gujarat",
+                    "postalCode": "395003",
+                    "country": "INDIA",
+                    "countryCode": "IN",
+                    "email": "info@polluconlab.com",
+                    "telephone": "919824111849"
+                },
+                "billingContact": {
+                    "name": "Mr. Madhukar Gandhi",
+                    "organization": "Pollucon Laboratories Pvt. Ltd.",
+                    "street1": "544, Belgium Tower, Opp. Linear Bus Stand, Ring Road, ",
+                    "city": "Surat",
+                    "state": "Gujarat",
+                    "postalCode": "395003",
+                    "country": "INDIA",
+                    "countryCode": "IN",
+                    "email": "info@polluconlab.com",
+                    "telephone": "919824111849"
+                },
+                "technicalContact": {
+                    "name": "Mr. Madhukar Gandhi",
+                    "organization": "Pollucon Laboratories Pvt. Ltd.",
+                    "street1": "544, Belgium Tower, Opp. Linear Bus Stand, Ring Road, ",
+                    "city": "Surat",
+                    "state": "Gujarat",
+                    "postalCode": "395003",
+                    "country": "INDIA",
+                    "countryCode": "IN",
+                    "email": "info@polluconlab.com",
+                    "telephone": "919824111849"
+                },
+                "domainName": "polluconlab.com",
+                "nameServers": {
+                    "hostNames": [
+                        "ns1.hostns.io",
+                        "ns2.hostns.io"
+                    ]
+                },
+                "status": "active",
+                "rawText": "{\"handle\":\"100415251_DOMAIN_COM-VRSN\",\"ldhName\":\"polluconlab.com\",\"nameservers\":[{\"ldhName\":\"NS1.HOSTNS.IO\",\"status\":[\"active\"],\"objectClassName\":\"nameserver\",\"lang\":\"en\"},{\"ldhName\":\"NS2.HOSTNS.IO\",\"status\":[\"active\"],\"objectClassName\":\"nameserver\",\"lang\":\"en\"}],\"secureDNS\":{\"delegationSigned\":false},\"entities\":[{\"handle\":\"REG436533-VRSN\",\"vcardArray\":[\"vcard\",[[\"version\",{},\"text\",\"4.0\"],[\"kind\",{},\"text\",\"individual\"],[\"fn\",{},\"text\",\"Mr. Madhukar Gandhi\"],[\"org\",{},\"text\",\"Pollucon Laboratories Pvt. Ltd.\"],[\"adr\",{\"cc\":\"IN\"},\"text\",[\"\",\"\",\"544, Belgium Tower, Opp. Linear Bus Stand, Ring Road, \",\"Surat\",\"Gujarat\",\"395003\",\"\"]],[\"email\",{},\"text\",\"info@polluconlab.com\"],[\"tel\",{\"type\":\"voice\"},\"uri\",\"tel:+919824111849\"]]],\"status\":[\"active\"],\"roles\":[\"registrant\"],\"objectClassName\":\"entity\",\"lang\":\"en\"},{\"handle\":\"TECH436533-VRSN\",\"vcardArray\":[\"vcard\",[[\"version\",{},\"text\",\"4.0\"],[\"kind\",{},\"text\",\"individual\"],[\"fn\",{},\"text\",\"Mr. Madhukar Gandhi\"],[\"org\",{},\"text\",\"Pollucon Laboratories Pvt. Ltd.\"],[\"adr\",{\"cc\":\"IN\"},\"text\",[\"\",\"\",\"544, Belgium Tower, Opp. Linear Bus Stand, Ring Road, \",\"Surat\",\"Gujarat\",\"395003\",\"\"]],[\"email\",{},\"text\",\"info@polluconlab.com\"],[\"tel\",{\"type\":\"voice\"},\"uri\",\"tel:+919824111849\"]]],\"status\":[\"active\"],\"roles\":[\"technical\"],\"objectClassName\":\"entity\",\"lang\":\"en\"},{\"handle\":\"BILL436533-VRSN\",\"vcardArray\":[\"vcard\",[[\"version\",{},\"text\",\"4.0\"],[\"kind\",{},\"text\",\"individual\"],[\"fn\",{},\"text\",\"Mr. Madhukar Gandhi\"],[\"org\",{},\"text\",\"Pollucon Laboratories Pvt. Ltd.\"],[\"adr\",{\"cc\":\"IN\"},\"text\",[\"\",\"\",\"544, Belgium Tower, Opp. Linear Bus Stand, Ring Road, \",\"Surat\",\"Gujarat\",\"395003\",\"\"]],[\"email\",{},\"text\",\"info@polluconlab.com\"],[\"tel\",{\"type\":\"voice\"},\"uri\",\"tel:+919824111849\"]]],\"status\":[\"active\"],\"roles\":[\"billing\"],\"objectClassName\":\"entity\",\"lang\":\"en\"},{\"handle\":\"ADMIN436533-VRSN\",\"vcardArray\":[\"vcard\",[[\"version\",{},\"text\",\"4.0\"],[\"kind\",{},\"text\",\"individual\"],[\"fn\",{},\"text\",\"Mr. Madhukar Gandhi\"],[\"org\",{},\"text\",\"Pollucon Laboratories Pvt. Ltd.\"],[\"adr\",{\"cc\":\"IN\"},\"text\",[\"\",\"\",\"544, Belgium Tower, Opp. Linear Bus Stand, Ring Road, \",\"Surat\",\"Gujarat\",\"395003\",\"\"]],[\"email\",{},\"text\",\"info@polluconlab.com\"],[\"tel\",{\"type\":\"voice\"},\"uri\",\"tel:+919824111849\"]]],\"status\":[\"active\"],\"roles\":[\"administrative\"],\"objectClassName\":\"entity\",\"lang\":\"en\"},{\"handle\":\"1250\",\"vcardArray\":[\"vcard\",[[\"version\",{},\"text\",\"4.0\"],[\"org\",{},\"text\",\"OwnRegistrar Inc\"],[\"fn\",{},\"text\",\"OwnRegistrar Inc\"],[\"tel\",{\"type\":\"voice\"},\"uri\",\"tel:+12124016235\"],[\"email\",{},\"text\",\"support@ownregistrar.com\"]]],\"status\":[\"active\"],\"roles\":[\"registrar\"],\"objectClassName\":\"entity\",\"lang\":\"en\",\"publicIds\":[{\"type\":\"IANA Registrar ID\",\"identifier\":\"1250\"}],\"entities\":[{\"handle\":\"1250-ABUSE\",\"vcardArray\":[\"vcard\",[[\"version\",{},\"text\",\"4.0\"],[\"org\",{},\"text\",\"OwnRegistrar Inc\"],[\"fn\",{},\"text\",\"OwnRegistrar Inc\"],[\"tel\",{\"type\":\"voice\"},\"uri\",\"tel:+12124016235\"],[\"email\",{},\"text\",\"abuse@ownregistrar.com\"]]],\"objectClassName\":\"entity\",\"roles\":[\"abuse\"]}],\"links\":[{\"value\":\"https://rdapbase.com/\",\"type\":\"application/rdap+json\",\"rel\":\"about\",\"href\":\"https://ownregistrar.com/\"}]}],\"status\":[\"active\"],\"events\":[{\"eventAction\":\"registration\",\"eventDate\":\"2003-07-12T07:15:15Z\"},{\"eventAction\":\"registrar expiration\",\"eventDate\":\"2026-07-12T07:15:15Z\"},{\"eventAction\":\"last changed\",\"eventDate\":\"2025-07-11T07:04:47Z\"},{\"eventAction\":\"last update of RDAP database\",\"eventDate\":\"2026-07-09T12:36:41Z\"}],\"notices\":[{\"title\":\"Status Codes\",\"description\":[\"For more information on domain status codes, please visit https://icann.org/epp\"],\"links\":[{\"value\":\"https://rdapbase.com/domain/POLLUCONLAB.COM\",\"type\":\"text/html\",\"rel\":\"glossary\",\"href\":\"https://icann.org/epp\"}]},{\"title\":\"RDDS Inaccuracy Complaint Form\",\"description\":[\"URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf\"],\"links\":[{\"value\":\"https://rdapbase.com/domain/POLLUCONLAB.COM\",\"type\":\"text/html\",\"rel\":\"help\",\"href\":\"https://icann.org/wicf\"}]},{\"title\":\"Terms of Use\",\"description\":[\"This service is subject to terms and conditions.\"],\"links\":[{\"value\":\"https://rdapbase.com/domain/POLLUCONLAB.COM\",\"type\":\"text/html\",\"rel\":\"terms-of-service\",\"href\":\"https://rdapserver.net/terms-of-use/\"}]}],\"rdapConformance\":[\"icann_rdap_response_profile_1\",\"icann_rdap_technical_implementation_guide_1\",\"rdap_level_0\"],\"objectClassName\":\"domain\",\"lang\":\"en\"}",
+                "parseCode": 123,
+                "strippedText": "{\"handle\":\"100415251_DOMAIN_COM-VRSN\",\"ldhName\":\"polluconlab.com\",\"nameservers\":[{\"ldhName\":\"NS1.HOSTNS.IO\",\"status\":[\"active\"],\"objectClassName\":\"nameserver\",\"lang\":\"en\"},{\"ldhName\":\"NS2.HOSTNS.IO\",\"status\":[\"active\"],\"objectClassName\":\"nameserver\",\"lang\":\"en\"}],\"secureDNS\":{\"delegationSigned\":false},\"entities\":[{\"handle\":\"REG436533-VRSN\",\"vcardArray\":[\"vcard\",[[\"version\",{},\"text\",\"4.0\"],[\"kind\",{},\"text\",\"individual\"],[\"fn\",{},\"text\",\"Mr. Madhukar Gandhi\"],[\"org\",{},\"text\",\"Pollucon Laboratories Pvt. Ltd.\"],[\"adr\",{\"cc\":\"IN\"},\"text\",[\"\",\"\",\"544, Belgium Tower, Opp. Linear Bus Stand, Ring Road, \",\"Surat\",\"Gujarat\",\"395003\",\"\"]],[\"email\",{},\"text\",\"info@polluconlab.com\"],[\"tel\",{\"type\":\"voice\"},\"uri\",\"tel:+919824111849\"]]],\"status\":[\"active\"],\"roles\":[\"registrant\"],\"objectClassName\":\"entity\",\"lang\":\"en\"},{\"handle\":\"TECH436533-VRSN\",\"vcardArray\":[\"vcard\",[[\"version\",{},\"text\",\"4.0\"],[\"kind\",{},\"text\",\"individual\"],[\"fn\",{},\"text\",\"Mr. Madhukar Gandhi\"],[\"org\",{},\"text\",\"Pollucon Laboratories Pvt. Ltd.\"],[\"adr\",{\"cc\":\"IN\"},\"text\",[\"\",\"\",\"544, Belgium Tower, Opp. Linear Bus Stand, Ring Road, \",\"Surat\",\"Gujarat\",\"395003\",\"\"]],[\"email\",{},\"text\",\"info@polluconlab.com\"],[\"tel\",{\"type\":\"voice\"},\"uri\",\"tel:+919824111849\"]]],\"status\":[\"active\"],\"roles\":[\"technical\"],\"objectClassName\":\"entity\",\"lang\":\"en\"},{\"handle\":\"BILL436533-VRSN\",\"vcardArray\":[\"vcard\",[[\"version\",{},\"text\",\"4.0\"],[\"kind\",{},\"text\",\"individual\"],[\"fn\",{},\"text\",\"Mr. Madhukar Gandhi\"],[\"org\",{},\"text\",\"Pollucon Laboratories Pvt. Ltd.\"],[\"adr\",{\"cc\":\"IN\"},\"text\",[\"\",\"\",\"544, Belgium Tower, Opp. Linear Bus Stand, Ring Road, \",\"Surat\",\"Gujarat\",\"395003\",\"\"]],[\"email\",{},\"text\",\"info@polluconlab.com\"],[\"tel\",{\"type\":\"voice\"},\"uri\",\"tel:+919824111849\"]]],\"status\":[\"active\"],\"roles\":[\"billing\"],\"objectClassName\":\"entity\",\"lang\":\"en\"},{\"handle\":\"ADMIN436533-VRSN\",\"vcardArray\":[\"vcard\",[[\"version\",{},\"text\",\"4.0\"],[\"kind\",{},\"text\",\"individual\"],[\"fn\",{},\"text\",\"Mr. Madhukar Gandhi\"],[\"org\",{},\"text\",\"Pollucon Laboratories Pvt. Ltd.\"],[\"adr\",{\"cc\":\"IN\"},\"text\",[\"\",\"\",\"544, Belgium Tower, Opp. Linear Bus Stand, Ring Road, \",\"Surat\",\"Gujarat\",\"395003\",\"\"]],[\"email\",{},\"text\",\"info@polluconlab.com\"],[\"tel\",{\"type\":\"voice\"},\"uri\",\"tel:+919824111849\"]]],\"status\":[\"active\"],\"roles\":[\"administrative\"],\"objectClassName\":\"entity\",\"lang\":\"en\"},{\"handle\":\"1250\",\"vcardArray\":[\"vcard\",[[\"version\",{},\"text\",\"4.0\"],[\"org\",{},\"text\",\"OwnRegistrar Inc\"],[\"fn\",{},\"text\",\"OwnRegistrar Inc\"],[\"tel\",{\"type\":\"voice\"},\"uri\",\"tel:+12124016235\"],[\"email\",{},\"text\",\"support@ownregistrar.com\"]]],\"status\":[\"active\"],\"roles\":[\"registrar\"],\"objectClassName\":\"entity\",\"lang\":\"en\",\"publicIds\":[{\"type\":\"IANA Registrar ID\",\"identifier\":\"1250\"}],\"entities\":[{\"handle\":\"1250-ABUSE\",\"vcardArray\":[\"vcard\",[[\"version\",{},\"text\",\"4.0\"],[\"org\",{},\"text\",\"OwnRegistrar Inc\"],[\"fn\",{},\"text\",\"OwnRegistrar Inc\"],[\"tel\",{\"type\":\"voice\"},\"uri\",\"tel:+12124016235\"],[\"email\",{},\"text\",\"abuse@ownregistrar.com\"]]],\"objectClassName\":\"entity\",\"roles\":[\"abuse\"]}],\"links\":[{\"value\":\"https://rdapbase.com/\",\"type\":\"application/rdap+json\",\"rel\":\"about\",\"href\":\"https://ownregistrar.com/\"}]}],\"status\":[\"active\"],\"events\":[{\"eventAction\":\"registration\",\"eventDate\":\"2003-07-12T07:15:15Z\"},{\"eventAction\":\"registrar expiration\",\"eventDate\":\"2026-07-12T07:15:15Z\"},{\"eventAction\":\"last changed\",\"eventDate\":\"2025-07-11T07:04:47Z\"},{\"eventAction\":\"last update of RDAP database\",\"eventDate\":\"2026-07-09T12:36:41Z\"}],\"notices\":[{\"title\":\"Status Codes\",\"description\":[\"For more information on domain status codes, please visit https://icann.org/epp\"],\"links\":[{\"value\":\"https://rdapbase.com/domain/POLLUCONLAB.COM\",\"type\":\"text/html\",\"rel\":\"glossary\",\"href\":\"https://icann.org/epp\"}]},{\"title\":\"RDDS Inaccuracy Complaint Form\",\"description\":[\"URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf\"],\"links\":[{\"value\":\"https://rdapbase.com/domain/POLLUCONLAB.COM\",\"type\":\"text/html\",\"rel\":\"help\",\"href\":\"https://icann.org/wicf\"}]},{\"title\":\"Terms of Use\",\"description\":[\"This service is subject to terms and conditions.\"],\"links\":[{\"value\":\"https://rdapbase.com/domain/POLLUCONLAB.COM\",\"type\":\"text/html\",\"rel\":\"terms-of-service\",\"href\":\"https://rdapserver.net/terms-of-use/\"}]}],\"rdapConformance\":[\"icann_rdap_response_profile_1\",\"icann_rdap_technical_implementation_guide_1\",\"rdap_level_0\"],\"objectClassName\":\"domain\",\"lang\":\"en\"}",
+                "audit": {
+                    "createdDate": "2026-07-09 12:36:39 UTC",
+                    "updatedDate": "2026-07-09 12:36:39 UTC"
+                },
+                "registrarName": "OwnRegistrar Inc",
+                "registrarIANAID": "1250",
+                "whoisServer": "https://rdapbase.com/",
+                "registryData": {
+                    "createdDate": "2003-07-12T07:15:15Z",
+                    "updatedDate": "2025-07-11T07:04:46Z",
+                    "expiresDate": "2026-07-12T07:15:15Z",
+                    "createdDateNormalized": "2003-07-12 07:15:15 UTC",
+                    "updatedDateNormalized": "2025-07-11 07:04:46 UTC",
+                    "expiresDateNormalized": "2026-07-12 07:15:15 UTC",
+                    "domainName": "polluconlab.com",
+                    "nameServers": {
+                        "hostNames": [
+                            "ns1.hostns.io",
+                            "ns2.hostns.io"
+                        ]
+                    },
+                    "status": "active",
+                    "rawText": "{\"objectClassName\":\"domain\",\"handle\":\"100415251_DOMAIN_COM-VRSN\",\"ldhName\":\"POLLUCONLAB.COM\",\"links\":[{\"value\":\"https:\\/\\/rdap.verisign.com\\/com\\/v1\\/domain\\/POLLUCONLAB.COM\",\"rel\":\"self\",\"href\":\"https:\\/\\/rdap.verisign.com\\/com\\/v1\\/domain\\/POLLUCONLAB.COM\",\"type\":\"application\\/rdap+json\"},{\"value\":\"https:\\/\\/rdapbase.com\\/domain\\/POLLUCONLAB.COM\",\"rel\":\"related\",\"href\":\"https:\\/\\/rdapbase.com\\/domain\\/POLLUCONLAB.COM\",\"type\":\"application\\/rdap+json\"}],\"status\":[\"active\"],\"entities\":[{\"objectClassName\":\"entity\",\"handle\":\"1250\",\"roles\":[\"registrar\"],\"links\":[{\"href\":\"http:\\/\\/www.ownregistrar.com\",\"type\":\"text\\/html\",\"value\":\"https:\\/\\/rdapbase.com\\/\",\"rel\":\"about\"}],\"publicIds\":[{\"type\":\"IANA Registrar ID\",\"identifier\":\"1250\"}],\"vcardArray\":[\"vcard\",[[\"version\",{},\"text\",\"4.0\"],[\"fn\",{},\"text\",\"OwnRegistrar, Inc.\"]]],\"entities\":[{\"objectClassName\":\"entity\",\"roles\":[\"abuse\"],\"vcardArray\":[\"vcard\",[[\"version\",{},\"text\",\"4.0\"],[\"fn\",{},\"text\",\"\"],[\"tel\",{\"type\":\"voice\"},\"uri\",\"tel:+1.2124016235\"],[\"email\",{},\"text\",\"abuse@ownregistrar.com\"]]]}]}],\"events\":[{\"eventAction\":\"registration\",\"eventDate\":\"2003-07-12T07:15:15Z\"},{\"eventAction\":\"expiration\",\"eventDate\":\"2026-07-12T07:15:15Z\"},{\"eventAction\":\"last changed\",\"eventDate\":\"2025-07-11T07:04:46Z\"},{\"eventAction\":\"last update of RDAP database\",\"eventDate\":\"2026-07-09T12:36:24Z\"}],\"secureDNS\":{\"delegationSigned\":false},\"nameservers\":[{\"objectClassName\":\"nameserver\",\"ldhName\":\"NS1.HOSTNS.IO\"},{\"objectClassName\":\"nameserver\",\"ldhName\":\"NS2.HOSTNS.IO\"}],\"rdapConformance\":[\"rdap_level_0\",\"icann_rdap_technical_implementation_guide_1\",\"icann_rdap_response_profile_1\"],\"notices\":[{\"title\":\"Terms of Service\",\"description\":[\"Service subject to Terms of Use.\"],\"links\":[{\"href\":\"https:\\/\\/www.verisign.com\\/domain-names\\/registration-data-access-protocol\\/terms-service\\/index.xhtml\",\"type\":\"text\\/html\",\"value\":\"https:\\/\\/rdap.verisign.com\\/com\\/v1\\/domain\\/polluconlab.com\",\"rel\":\"terms-of-service\"}]},{\"title\":\"Status Codes\",\"description\":[\"For more information on domain status codes, please visit https:\\/\\/icann.org\\/epp\"],\"links\":[{\"href\":\"https:\\/\\/icann.org\\/epp\",\"type\":\"text\\/html\"}]},{\"title\":\"RDDS Inaccuracy Complaint Form\",\"description\":[\"URL of the ICANN RDDS Inaccuracy Complaint Form: https:\\/\\/icann.org\\/wicf\"],\"links\":[{\"href\":\"https:\\/\\/icann.org\\/wicf\",\"type\":\"text\\/html\",\"value\":\"https:\\/\\/rdap.verisign.com\\/com\\/v1\\/domain\\/polluconlab.com\",\"rel\":\"help\"}]}]}",
+                    "parseCode": 127,
+                    "strippedText": "{\"objectClassName\":\"domain\",\"handle\":\"100415251_DOMAIN_COM-VRSN\",\"ldhName\":\"POLLUCONLAB.COM\",\"links\":[{\"value\":\"https:\\/\\/rdap.verisign.com\\/com\\/v1\\/domain\\/POLLUCONLAB.COM\",\"rel\":\"self\",\"href\":\"https:\\/\\/rdap.verisign.com\\/com\\/v1\\/domain\\/POLLUCONLAB.COM\",\"type\":\"application\\/rdap+json\"},{\"value\":\"https:\\/\\/rdapbase.com\\/domain\\/POLLUCONLAB.COM\",\"rel\":\"related\",\"href\":\"https:\\/\\/rdapbase.com\\/domain\\/POLLUCONLAB.COM\",\"type\":\"application\\/rdap+json\"}],\"status\":[\"active\"],\"entities\":[{\"objectClassName\":\"entity\",\"handle\":\"1250\",\"roles\":[\"registrar\"],\"links\":[{\"href\":\"http:\\/\\/www.ownregistrar.com\",\"type\":\"text\\/html\",\"value\":\"https:\\/\\/rdapbase.com\\/\",\"rel\":\"about\"}],\"publicIds\":[{\"type\":\"IANA Registrar ID\",\"identifier\":\"1250\"}],\"vcardArray\":[\"vcard\",[[\"version\",{},\"text\",\"4.0\"],[\"fn\",{},\"text\",\"OwnRegistrar, Inc.\"]]],\"entities\":[{\"objectClassName\":\"entity\",\"roles\":[\"abuse\"],\"vcardArray\":[\"vcard\",[[\"version\",{},\"text\",\"4.0\"],[\"fn\",{},\"text\",\"\"],[\"tel\",{\"type\":\"voice\"},\"uri\",\"tel:+1.2124016235\"],[\"email\",{},\"text\",\"abuse@ownregistrar.com\"]]]}]}],\"events\":[{\"eventAction\":\"registration\",\"eventDate\":\"2003-07-12T07:15:15Z\"},{\"eventAction\":\"expiration\",\"eventDate\":\"2026-07-12T07:15:15Z\"},{\"eventAction\":\"last changed\",\"eventDate\":\"2025-07-11T07:04:46Z\"},{\"eventAction\":\"last update of RDAP database\",\"eventDate\":\"2026-07-09T12:36:24Z\"}],\"secureDNS\":{\"delegationSigned\":false},\"nameservers\":[{\"objectClassName\":\"nameserver\",\"ldhName\":\"NS1.HOSTNS.IO\"},{\"objectClassName\":\"nameserver\",\"ldhName\":\"NS2.HOSTNS.IO\"}],\"rdapConformance\":[\"rdap_level_0\",\"icann_rdap_technical_implementation_guide_1\",\"icann_rdap_response_profile_1\"],\"notices\":[{\"title\":\"Terms of Service\",\"description\":[\"Service subject to Terms of Use.\"],\"links\":[{\"href\":\"https:\\/\\/www.verisign.com\\/domain-names\\/registration-data-access-protocol\\/terms-service\\/index.xhtml\",\"type\":\"text\\/html\",\"value\":\"https:\\/\\/rdap.verisign.com\\/com\\/v1\\/domain\\/polluconlab.com\",\"rel\":\"terms-of-service\"}]},{\"title\":\"Status Codes\",\"description\":[\"For more information on domain status codes, please visit https:\\/\\/icann.org\\/epp\"],\"links\":[{\"href\":\"https:\\/\\/icann.org\\/epp\",\"type\":\"text\\/html\"}]},{\"title\":\"RDDS Inaccuracy Complaint Form\",\"description\":[\"URL of the ICANN RDDS Inaccuracy Complaint Form: https:\\/\\/icann.org\\/wicf\"],\"links\":[{\"href\":\"https:\\/\\/icann.org\\/wicf\",\"type\":\"text\\/html\",\"value\":\"https:\\/\\/rdap.verisign.com\\/com\\/v1\\/domain\\/polluconlab.com\",\"rel\":\"help\"}]}]}",
+                    "audit": {
+                        "createdDate": "2026-07-09 12:36:38 UTC",
+                        "updatedDate": "2026-07-09 12:36:38 UTC"
+                    },
+                    "registrarName": "OwnRegistrar, Inc.",
+                    "registrarIANAID": "1250",
+                    "whoisServer": "https://rdap.verisign.com/com/v1"
+                },
+                "contactEmail": "info@polluconlab.com",
+                "domainAvailability": "UNAVAILABLE",
+                "domainNameExt": ".com",
+                "estimatedDomainAge": 8398
+            },
+            "response_time": 3.815
+        }
+    }
+]

@@ -1,0 +1,23 @@
+# Secrets & local API configuration
+config.py
+.env
+.env.*
+*.key
+
+# Python cache & bytecode (may embed secrets from config.py)
+__pycache__/
+*.py[cod]
+*.so
+
+# Generated personal scan reports
+*_report.txt
+*_report.json
+reports/
+
+# Virtual environments & editor files
+venv/
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,4 +1,1 @@
-requests
-python-whois
-dnspython
-
+requests>=2.31.0

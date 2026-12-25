@@ -1,4 +1,4 @@
-# IP Recon Tool (v5.2)
+# IP Recon Tool 
 
 A menu-driven Python 3 command-line toolkit for quick public IP lookups, ASN mapping, Reverse DNS, Domain WHOIS, and Domain Reputation checks — built on Kali Linux and works across Python 3 environments.
 
